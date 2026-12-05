@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2d2060"/><stop offset="1" stop-color="#131326"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfc8ea"/>
+    </linearGradient>
+    <g id="lines" fill="none"><path d="M34 124 L85.4 320.6 A24 24 0 0 0 130.9 323.3 L150.7 273.0 A24 24 0 0 1 195.3 273.0 L215.1 323.3 A24 24 0 0 0 260.6 320.6 L312 124"/><path d="M340 150 L484 150 M412 150 L412 384"/></g>
+    <mask id="rails" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <use href="#lines" stroke="#fff" stroke-width="40"/>
+      <use href="#lines" stroke="#000" stroke-width="25"/>
+    </mask>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <g transform="translate(256 262) scale(0.9) translate(-259 -256)">
+  <g fill="none" stroke="#8b5cf6" stroke-width="60" stroke-dasharray="9 13">
+    <path d="M34 124 L85.4 320.6 A24 24 0 0 0 130.9 323.3 L150.7 273.0 A24 24 0 0 1 195.3 273.0 L215.1 323.3 A24 24 0 0 0 260.6 320.6 L312 124"/><path d="M340 150 L484 150"/><path d="M412 172 L412 384"/>
+  </g>
+  <rect width="512" height="512" fill="url(#rail)" mask="url(#rails)"/>
+  <g fill="#f5c542">
+    <rect x="-23" y="-6" width="46" height="11" rx="3" transform="translate(34 122) rotate(-14.6)"/>
+    <rect x="-23" y="-6" width="46" height="11" rx="3" transform="translate(312 122) rotate(14.6)"/>
+    <rect x="-23" y="-6" width="46" height="11" rx="3" transform="translate(486 150) rotate(90)"/>
+    <rect x="-23" y="-6" width="46" height="11" rx="3" transform="translate(412 386)"/>
+  </g>
+  </g>
+</svg>
